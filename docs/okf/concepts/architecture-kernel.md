@@ -4,10 +4,10 @@ title: Kernel
 description: "pyComputer kernel architecture"
 source: "https://nisoku.org/pyComputer/docs/architecture/kernel/"
 path: /architecture/kernel/
-updated: 2026-10-26
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-10-26T18:38:09.345Z"
+  generated_at: "2026-12-03T21:19:58.326Z"
 ---
 ---
 title: "Kernel"

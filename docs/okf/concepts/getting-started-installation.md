@@ -4,10 +4,10 @@ title: Installation
 description: "Install pyComputer on your system"
 source: "https://nisoku.org/pyComputer/docs/getting-started/installation/"
 path: /getting-started/installation/
-updated: 2026-10-26
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-10-26T18:38:09.347Z"
+  generated_at: "2026-12-03T21:19:58.326Z"
 ---
 ---
 title: "Installation"

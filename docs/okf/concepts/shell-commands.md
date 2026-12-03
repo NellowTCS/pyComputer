@@ -4,10 +4,10 @@ title: "Shell Commands"
 description: "Detailed shell command reference"
 source: "https://nisoku.org/pyComputer/docs/shell/commands/"
 path: /shell/commands/
-updated: 2026-10-26
+updated: 2026-12-03
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-10-26T18:38:09.352Z"
+  generated_at: "2026-12-03T21:19:58.327Z"
 ---
 ---
 title: "Shell Commands"
