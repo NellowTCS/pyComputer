@@ -7,7 +7,7 @@ path: /architecture/boot/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T02:10:35.497Z"
+  generated_at: "2026-12-06T02:13:25.574Z"
 ---
 ---
 title: "Boot Sequence"

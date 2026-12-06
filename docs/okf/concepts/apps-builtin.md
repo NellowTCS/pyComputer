@@ -6,7 +6,7 @@ path: /apps/builtin/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T02:10:35.496Z"
+  generated_at: "2026-12-06T02:13:25.573Z"
 ---
 # Built-in Apps
 
