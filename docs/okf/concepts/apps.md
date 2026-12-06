@@ -4,10 +4,10 @@ title: Apps
 description: "Overview of pyComputer's app system"
 source: "https://nisoku.org/pyComputer/docs/apps/"
 path: /apps/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:19:58.325Z"
+  generated_at: "2026-12-06T02:10:35.496Z"
 ---
 ---
 title: "Apps"

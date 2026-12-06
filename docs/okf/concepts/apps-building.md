@@ -4,10 +4,10 @@ title: "Building Apps"
 description: "How to create a pyComputer application"
 source: "https://nisoku.org/pyComputer/docs/apps/building/"
 path: /apps/building/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:19:58.324Z"
+  generated_at: "2026-12-06T02:10:35.495Z"
 ---
 ---
 title: "Building Apps"

@@ -4,10 +4,10 @@ title: "VFS Layer"
 description: "Virtual filesystem architecture"
 source: "https://nisoku.org/pyComputer/docs/architecture/vfs/"
 path: /architecture/vfs/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:19:58.326Z"
+  generated_at: "2026-12-06T02:10:35.498Z"
 ---
 ---
 title: "VFS Layer"

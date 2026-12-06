@@ -4,10 +4,10 @@ title: "Package Manager"
 description: "The pkg command reference"
 source: "https://nisoku.org/pyComputer/docs/shell/pkg/"
 path: /shell/pkg/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:19:58.328Z"
+  generated_at: "2026-12-06T02:10:35.506Z"
 ---
 ---
 title: "Package Manager"
