@@ -4,10 +4,10 @@ title: "Virtual Filesystem"
 description: "VFS SDK reference"
 source: "https://nisoku.org/pyComputer/docs/sdk/vfs/"
 path: /sdk/vfs/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T02:13:25.576Z"
+  generated_at: "2026-12-08T07:59:16.402Z"
 ---
 ---
 title: "Virtual Filesystem"

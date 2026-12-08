@@ -4,7 +4,7 @@
 
 ---
 
-## [Building Apps](https://nisoku.org/pyComputer/docs/apps/building/)
+## [Building Apps](https://nisoku.org/pyComputer/docs/apps/building/) (Apps)
 
 ---
 title: "Building Apps"
@@ -143,7 +143,7 @@ The `.pycapp` is a ZIP file containing all app files plus `manifest.json`. The b
 
 ---
 
-## [Built-in Apps](https://nisoku.org/pyComputer/docs/apps/builtin/)
+## [Built-in Apps](https://nisoku.org/pyComputer/docs/apps/builtin/) (Apps)
 
 # Built-in Apps
 
@@ -179,7 +179,7 @@ from the registry. See [Package Manager](../shell/pkg.md) for details.
 
 ---
 
-## [Apps](https://nisoku.org/pyComputer/docs/apps/)
+## [Apps](https://nisoku.org/pyComputer/docs/apps/) (Apps)
 
 ---
 title: "Apps"
@@ -212,7 +212,7 @@ pyComputer ships with several pre-installed apps in `root/usr/apps/`:
 
 ---
 
-## [.pycapp Format](https://nisoku.org/pyComputer/docs/apps/pycapp/)
+## [.pycapp Format](https://nisoku.org/pyComputer/docs/apps/pycapp/) (Apps)
 
 ---
 title: ".pycapp Format"
@@ -281,7 +281,7 @@ When built, the bundler prints a SHA-256 hash of the archive. Verify downloads a
 
 ---
 
-## [Boot Sequence](https://nisoku.org/pyComputer/docs/architecture/boot/)
+## [Boot Sequence](https://nisoku.org/pyComputer/docs/architecture/boot/) (Architecture)
 
 ---
 title: "Boot Sequence"
@@ -323,7 +323,7 @@ The shell starts its event loop, presenting the prompt and waiting for commands.
 
 ---
 
-## [Architecture](https://nisoku.org/pyComputer/docs/architecture/)
+## [Architecture](https://nisoku.org/pyComputer/docs/architecture/) (Architecture)
 
 ---
 title: "Architecture"
@@ -377,7 +377,7 @@ flowchart TB
 
 ---
 
-## [Kernel](https://nisoku.org/pyComputer/docs/architecture/kernel/)
+## [Kernel](https://nisoku.org/pyComputer/docs/architecture/kernel/) (Architecture)
 
 ---
 title: "Kernel"
@@ -419,7 +419,7 @@ The registry tracks installed apps in `sys/apps.json`. It is a simple JSON array
 
 ---
 
-## [VFS Layer](https://nisoku.org/pyComputer/docs/architecture/vfs/)
+## [VFS Layer](https://nisoku.org/pyComputer/docs/architecture/vfs/) (Architecture)
 
 ---
 title: "VFS Layer"
@@ -465,7 +465,7 @@ vfs.abspath("/boot/logo.txt") # → /path/to/data/boot/logo.txt
 
 ---
 
-## [Core Concepts](https://nisoku.org/pyComputer/docs/getting-started/concepts/)
+## [Core Concepts](https://nisoku.org/pyComputer/docs/getting-started/concepts/) (Getting Started)
 
 ---
 title: "Core Concepts"
@@ -560,7 +560,7 @@ The shell is a command-line interface with:
 
 ---
 
-## [Installation](https://nisoku.org/pyComputer/docs/getting-started/installation/)
+## [Installation](https://nisoku.org/pyComputer/docs/getting-started/installation/) (Getting Started)
 
 ---
 title: "Installation"
@@ -637,7 +637,7 @@ pip install pycomputersdk
 
 ---
 
-## [Quick Start](https://nisoku.org/pyComputer/docs/getting-started/quickstart/)
+## [Quick Start](https://nisoku.org/pyComputer/docs/getting-started/quickstart/) (Getting Started)
 
 ---
 title: "Quick Start"
@@ -847,7 +847,7 @@ Browse the full documentation.
 
 ---
 
-## [SDK Reference](https://nisoku.org/pyComputer/docs/sdk/)
+## [SDK Reference](https://nisoku.org/pyComputer/docs/sdk/) (Sdk)
 
 ---
 title: "SDK Reference"
@@ -941,7 +941,7 @@ info(f"Hello, {name}!")
 
 ---
 
-## [Input Handling](https://nisoku.org/pyComputer/docs/sdk/input/)
+## [Input Handling](https://nisoku.org/pyComputer/docs/sdk/input/) (Sdk)
 
 ---
 title: "Input Handling"
@@ -1005,7 +1005,7 @@ In the browser (Pyodide), input is received via `web_input_queue`. JavaScript pu
 
 ---
 
-## [Renderer](https://nisoku.org/pyComputer/docs/sdk/renderer/)
+## [Renderer](https://nisoku.org/pyComputer/docs/sdk/renderer/) (Sdk)
 
 ---
 title: "Renderer"
@@ -1089,7 +1089,7 @@ Renderer(ci_mode=False, theme="default")
 
 ---
 
-## [Standard Library](https://nisoku.org/pyComputer/docs/sdk/stdlib/)
+## [Standard Library](https://nisoku.org/pyComputer/docs/sdk/stdlib/) (Sdk)
 
 ---
 title: "Standard Library"
@@ -1150,7 +1150,7 @@ from pycomputersdk.std import (
 
 ---
 
-## [Virtual Filesystem](https://nisoku.org/pyComputer/docs/sdk/vfs/)
+## [Virtual Filesystem](https://nisoku.org/pyComputer/docs/sdk/vfs/) (Sdk)
 
 ---
 title: "Virtual Filesystem"
@@ -1202,7 +1202,7 @@ abspath("/sys/apps.json") → /path/to/data/sys/apps.json
 
 ---
 
-## [Shell Commands](https://nisoku.org/pyComputer/docs/shell/commands/)
+## [Shell Commands](https://nisoku.org/pyComputer/docs/shell/commands/) (Shell)
 
 ---
 title: "Shell Commands"
@@ -1315,7 +1315,7 @@ Remove files and directories.
 
 ---
 
-## [Shell](https://nisoku.org/pyComputer/docs/shell/)
+## [Shell](https://nisoku.org/pyComputer/docs/shell/) (Shell)
 
 ---
 title: "Shell"
@@ -1362,7 +1362,7 @@ Commands are parsed with `shlex.split()`, supporting single and double quotes, e
 
 ---
 
-## [Package Manager](https://nisoku.org/pyComputer/docs/shell/pkg/)
+## [Package Manager](https://nisoku.org/pyComputer/docs/shell/pkg/) (Shell)
 
 ---
 title: "Package Manager"

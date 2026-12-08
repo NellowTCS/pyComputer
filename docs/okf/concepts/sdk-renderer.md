@@ -4,10 +4,10 @@ title: Renderer
 description: "SDK Renderer class reference"
 source: "https://nisoku.org/pyComputer/docs/sdk/renderer/"
 path: /sdk/renderer/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T02:13:25.575Z"
+  generated_at: "2026-12-08T07:59:16.401Z"
 ---
 ---
 title: "Renderer"

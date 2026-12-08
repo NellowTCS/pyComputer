@@ -4,10 +4,10 @@ title: Architecture
 description: "pyComputer architecture overview"
 source: "https://nisoku.org/pyComputer/docs/architecture/"
 path: /architecture/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T02:13:25.574Z"
+  generated_at: "2026-12-08T07:59:16.398Z"
 ---
 ---
 title: "Architecture"

@@ -10,7 +10,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="generator" content="docmd v0.9.7">
+    <meta name="generator" content="docmd v0.10.2">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <script>
@@ -27,6 +27,21 @@
       window.DOCMD_LOCALE = "";
       window.DOCMD_DEFAULT_LOCALE = "";
     </script>
+    <style>
+      html {
+        visibility: hidden;
+      }
+    </style>
+    <title>Package Manager - pyComputer</title>
+    
+    
+
+    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxeerd5s">
+    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxeerd5s">
+    
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxeerd5s" id="hljs-light" >
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxeerd5s" id="hljs-dark" disabled>
+    
     <script>/**
  * --------------------------------------------------------------------
  * docmd : the zero-config documentation engine.
@@ -93,25 +108,11 @@
     console.error('Theme init failed', e);
   }
 })();</script>
-    <style>
-      html {
-        visibility: hidden;
-      }
-    </style>
-    <title>Package Manager - pyComputer</title>
-    
-    
-
-    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxb7izft">
-    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxb7izft">
-    
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxb7izft" id="hljs-light" >
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxb7izft" id="hljs-dark" disabled>
-    
     
 <meta name="description" content="The pkg command reference">
 <link rel="canonical" href="https://nisoku.org/pyComputer/docs/shell/pkg/">
 <meta property="og:title" content="Package Manager - pyComputer">
+<meta property="og:site_name" content="pyComputer">
 <meta property="og:description" content="The pkg command reference">
 <meta property="og:url" content="https://nisoku.org/pyComputer/docs/shell/pkg/">
 <meta property="og:type" content="website">
@@ -125,10 +126,10 @@
 
 
 
-<link rel="stylesheet" href="../../assets/css/docmd-theme-ruby.css?v=mxb7izft" >
-<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxb7izft" >
-<link rel="stylesheet" href="../../assets/css/docmd-openapi.css?v=mxb7izft" >
-<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxb7izft" >
+<link rel="stylesheet" href="../../assets/css/docmd-theme-ruby.css?v=mxeerd5s" >
+<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxeerd5s" >
+<link rel="stylesheet" href="../../assets/css/docmd-openapi.css?v=mxeerd5s" >
+<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxeerd5s" >
 
     
     
@@ -620,7 +621,7 @@
   stroke-linejoin="round"
 >
   <path d="M12 5v16" />
-  <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
 </svg>
 
           
@@ -1375,13 +1376,13 @@
             <div class="page-footer-actions">
               
               
-                <span class="git-last-updated" data-timestamp="1796523171000">
+                <span class="git-last-updated" data-timestamp="1796716514000">
                   <svg class="git-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
                   <span class="git-label">Last updated:</span>
-                  <span class="git-time" data-timestamp="1796523171000"></span>
+                  <span class="git-time" data-timestamp="1796716514000"></span>
                   
                   <div class="git-commit-tooltip" role="tooltip">
                     <div class="git-tooltip-title">Recent commits</div>
@@ -1394,10 +1395,10 @@
                             
                           </div>
                           <div class="git-commit-details">
-                            <div class="git-commit-message" title="Update dependency docmd-search to v0.1.7 (#36)">Update dependency docmd-search to v0....</div>
+                            <div class="git-commit-message" title="Lock file maintenance (#46)">Lock file maintenance (#46)</div>
                             <div class="git-commit-meta">
                               <span class="git-commit-author">renovate[bot]</span>
-                              <span class="git-commit-date" data-timestamp="1796523171000"></span>
+                              <span class="git-commit-date" data-timestamp="1796716514000"></span>
                             </div>
                           </div>
                         </li>
@@ -1490,14 +1491,18 @@
         </div>
       </div>
       
-      <script src="../../assets/js/docmd-main.js?v=mxb7izft"></script>
       
-      <script src="../../assets/js/docmd-git.js?v=mxb7izft"></script>
-      <script src="../../assets/js/docmd-image-lightbox.js?v=mxb7izft" ></script>
-<script src="../../assets/js/vendor/minisearch.js?v=mxb7izft" ></script>
-<script src="../../assets/js/docmd-search.js?v=mxb7izft" ></script>
-<script src="../../assets/js/docmd-git.js?v=mxb7izft" ></script>
-<script src="../../assets/js/docmd-ai.js?v=mxb7izft" ></script>
+      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.2","buildTime":"2026-12-08T07:59:05.111Z","buildDate":"2026-12-08","buildYear":"2026","gitCommit":"e44be07","gitBranch":"main"},"DOCMD_VERSION":"0.10.2","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-08","GIT_COMMIT":"e44be07","GIT_BRANCH":"main","git":{"commit":"e44be07","branch":"main"},"site":{"title":"pyComputer","base":"/pyComputer/docs/"},"page":{"title":"Package Manager","slug":"/pyComputer/docs/shell/pkg/","path":"shell/pkg/index.html"},"frontmatter":{"title":"Package Manager","description":"The pkg command reference","_git":{"lastUpdated":"2026-12-08T07:55:14.000Z","lastUpdatedTimestamp":1796716514000,"commits":[{"hash":"e44be07382e574100be0ad31a2c226f183d7773b","shortHash":"e44be07","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-08T07:55:14.000Z","timestamp":1796716514000,"message":"Lock file maintenance (#46)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
+      
+      <script src="../../assets/js/docmd-runtime.js?v=mxeerd5s"></script>
+      <script src="../../assets/js/docmd-main.js?v=mxeerd5s"></script>
+      
+      <script src="../../assets/js/docmd-git.js?v=mxeerd5s"></script>
+      <script src="../../assets/js/docmd-image-lightbox.js?v=mxeerd5s" ></script>
+<script src="../../assets/js/vendor/minisearch.js?v=mxeerd5s" ></script>
+<script src="../../assets/js/docmd-search.js?v=mxeerd5s" ></script>
+<script src="../../assets/js/docmd-git.js?v=mxeerd5s" ></script>
+<script src="../../assets/js/docmd-ai.js?v=mxeerd5s" ></script>
 
   <!-- Search Modal (Injected by @docmd/plugin-search) -->
   <div id="docmd-search-modal" class="docmd-search-modal" style="display: none;" data-semantic="true" data-show-confidence="true" data-show-filters="true"
@@ -1573,7 +1578,7 @@
     </script>
 
 <script>window.__git_config={"repo":"https://github.com/NellowTCS/pyComputer/edit/main/","branch":"main","editLink":true,"lastUpdated":true,"commitHistory":true,"maxCommits":5,"dateFormat":"relative"};window.__git_i18n={"lastUpdated":"Last updated","recentCommits":"Recent commits","viewCommitHistory":"View commit history","editOnGitHub":"Edit on GitHub","editOnGitLab":"Edit on GitLab","editOnBitbucket":"Edit on Bitbucket","editThisPage":"Edit this page","justNow":"just now","minutesAgo":"{n}m ago","hoursAgo":"{n}h ago","daysAgo":"{n}d ago"}</script>
-<div id="docmd-ai-root"></div><script>window.__docmd_ai_config={"endpoint":"","cloud":{},"captcha":true,"position":"bottom-center","siteTitle":"pyComputer","siteBase":"/pyComputer/docs/","siteUrl":"https://nisoku.org/pyComputer/docs/","versions":null,"i18n":null,"navigation":[{"title":"Home","path":"/","icon":"home"},{"title":"Getting Started","icon":"rocket","collapsible":false,"children":[{"title":"Quick Start","path":"/getting-started/quickstart/","icon":"play"},{"title":"Installation","path":"/getting-started/installation/","icon":"download"},{"title":"Core Concepts","path":"/getting-started/concepts/","icon":"book"}]},{"title":"Apps","icon":"package","path":"/apps/","collapsible":false,"children":[{"title":"Built-in Apps","path":"/apps/builtin/","icon":"box"},{"title":"Building Apps","path":"/apps/building/","icon":"code"},{"title":".pycapp Format","path":"/apps/pycapp/","icon":"archive"}]},{"title":"SDK Reference","icon":"code","path":"/sdk/","collapsible":false,"children":[{"title":"Renderer","path":"/sdk/renderer/","icon":"monitor"},{"title":"Input","path":"/sdk/input/","icon":"keyboard"},{"title":"Std Library","path":"/sdk/stdlib/","icon":"book-open"},{"title":"VFS","path":"/sdk/vfs/","icon":"folder"}]},{"title":"Shell","icon":"terminal","path":"/shell/","collapsible":false,"children":[{"title":"Commands","path":"/shell/commands/","icon":"list"},{"title":"Package Manager","path":"/shell/pkg/","icon":"package"}]},{"title":"Architecture","icon":"git-commit","path":"/architecture/","collapsible":false,"children":[{"title":"Kernel","path":"/architecture/kernel/","icon":"cpu"},{"title":"VFS Layer","path":"/architecture/vfs/","icon":"hard-drive"},{"title":"Boot Sequence","path":"/architecture/boot/","icon":"power"}]},{"title":"GitHub","path":"https://github.com/NellowTCS/pyComputer","icon":"github","external":true}],"searchCapabilities":{"keyword":true,"semantic":true},"isWorkspace":false,"workspaceProjects":[],"messageActions":false,"contextLimit":5};</script>
+<div id="docmd-ai-root"></div><script>window.__docmd_ai_config={"endpoint":"","cloud":{},"captcha":true,"position":"bottom-center","siteTitle":"pyComputer","siteBase":"/pyComputer/docs/","siteUrl":"https://nisoku.org/pyComputer/docs/","versions":null,"i18n":null,"navigation":[{"title":"Home","path":"/","icon":"home"},{"title":"Getting Started","icon":"rocket","collapsible":false,"children":[{"title":"Quick Start","path":"/getting-started/quickstart/","icon":"play"},{"title":"Installation","path":"/getting-started/installation/","icon":"download"},{"title":"Core Concepts","path":"/getting-started/concepts/","icon":"book"}]},{"title":"Apps","icon":"package","path":"/apps/","collapsible":false,"children":[{"title":"Built-in Apps","path":"/apps/builtin/","icon":"box"},{"title":"Building Apps","path":"/apps/building/","icon":"code"},{"title":".pycapp Format","path":"/apps/pycapp/","icon":"archive"}]},{"title":"SDK Reference","icon":"code","path":"/sdk/","collapsible":false,"children":[{"title":"Renderer","path":"/sdk/renderer/","icon":"monitor"},{"title":"Input","path":"/sdk/input/","icon":"keyboard"},{"title":"Std Library","path":"/sdk/stdlib/","icon":"book-open"},{"title":"VFS","path":"/sdk/vfs/","icon":"folder"}]},{"title":"Shell","icon":"terminal","path":"/shell/","collapsible":false,"children":[{"title":"Commands","path":"/shell/commands/","icon":"list"},{"title":"Package Manager","path":"/shell/pkg/","icon":"package"}]},{"title":"Architecture","icon":"git-commit","path":"/architecture/","collapsible":false,"children":[{"title":"Kernel","path":"/architecture/kernel/","icon":"cpu"},{"title":"VFS Layer","path":"/architecture/vfs/","icon":"hard-drive"},{"title":"Boot Sequence","path":"/architecture/boot/","icon":"power"}]},{"title":"GitHub","path":"https://github.com/NellowTCS/pyComputer","icon":"github","external":true}],"searchCapabilities":{"keyword":true,"semantic":true},"isWorkspace":false,"workspaceProjects":[],"messageActions":false,"fetchExternalUrls":false,"contextLimit":5};</script>
       
       
       

@@ -4,10 +4,10 @@ title: "SDK Reference"
 description: "pyComputer SDK reference"
 source: "https://nisoku.org/pyComputer/docs/sdk/"
 path: /sdk/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T02:13:25.575Z"
+  generated_at: "2026-12-08T07:59:16.400Z"
 ---
 ---
 title: "SDK Reference"
