@@ -7,7 +7,7 @@ path: /shell/commands/
 updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-13T10:14:26.112Z"
+  generated_at: "2026-12-13T10:15:53.074Z"
 ---
 ---
 title: "Shell Commands"
