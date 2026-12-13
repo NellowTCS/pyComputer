@@ -10,7 +10,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="generator" content="docmd v0.10.2">
+    <meta name="generator" content="docmd v0.10.3">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <script>
@@ -27,21 +27,6 @@
       window.DOCMD_LOCALE = "";
       window.DOCMD_DEFAULT_LOCALE = "";
     </script>
-    <style>
-      html {
-        visibility: hidden;
-      }
-    </style>
-    <title>Input Handling - pyComputer</title>
-    
-    
-
-    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxloncoz">
-    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxloncoz">
-    
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxloncoz" id="hljs-light" >
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxloncoz" id="hljs-dark" disabled>
-    
     <script>/**
  * --------------------------------------------------------------------
  * docmd : the zero-config documentation engine.
@@ -85,21 +70,28 @@
       theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
 
-    // 2. Apply to Root
+    // 2. Apply to Root immediately (before any stylesheets load — zero FOUC)
     document.documentElement.setAttribute('data-theme', theme);
 
-    // 3. Highlight.js Toggle Strategy
-    var lightLink = document.getElementById('hljs-light');
-    var darkLink = document.getElementById('hljs-dark');
-
-    if (lightLink && darkLink) {
-      if (theme === 'dark') {
-        lightLink.disabled = true;
-        darkLink.disabled = false;
-      } else {
-        lightLink.disabled = false;
-        darkLink.disabled = true;
+    // 3. Highlight.js Toggle Strategy (works both before and after <link id="hljs-*"> is parsed)
+    function syncHljs() {
+      var lightLink = document.getElementById('hljs-light');
+      var darkLink = document.getElementById('hljs-dark');
+      if (lightLink && darkLink) {
+        if (theme === 'dark') {
+          lightLink.disabled = true;
+          darkLink.disabled = false;
+        } else {
+          lightLink.disabled = false;
+          darkLink.disabled = true;
+        }
+        return true;
       }
+      return false;
+    }
+
+    if (!syncHljs()) {
+      document.addEventListener('DOMContentLoaded', syncHljs, { once: true });
     }
 
     document.documentElement.style.visibility = "visible";
@@ -108,6 +100,16 @@
     console.error('Theme init failed', e);
   }
 })();</script>
+    <title>Input Handling - pyComputer</title>
+    
+    
+
+    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxloq8yh">
+    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxloq8yh">
+    
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxloq8yh" id="hljs-light" >
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxloq8yh" id="hljs-dark" disabled>
+    
     
 <meta name="description" content="SDK keyboard input reference">
 <link rel="canonical" href="https://nisoku.org/pyComputer/docs/sdk/input/">
@@ -126,10 +128,9 @@
 
 
 
-<link rel="stylesheet" href="../../assets/css/docmd-theme-ruby.css?v=mxloncoz" >
-<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxloncoz" >
-<link rel="stylesheet" href="../../assets/css/docmd-openapi.css?v=mxloncoz" >
-<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxloncoz" >
+<link rel="stylesheet" href="../../assets/css/docmd-theme-ruby.css?v=mxloq8yh">
+<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxloq8yh">
+<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxloq8yh">
 
     
     
@@ -1133,7 +1134,7 @@
                             
                           </li>
                         
-                          <li class="breadcrumb-item active" aria-current=&quot;page&quot;>
+                          <li class="breadcrumb-item active" aria-current="page">
                             
                               <span>Input</span>
                             
@@ -1362,13 +1363,13 @@ Key.<span class="hljs-attr">F4</span>         <span class="hljs-comment"># &quot
             <div class="page-footer-actions">
               
               
-                <span class="git-last-updated" data-timestamp="1797156588000">
+                <span class="git-last-updated" data-timestamp="1797156724000">
                   <svg class="git-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
                   <span class="git-label">Last updated:</span>
-                  <span class="git-time" data-timestamp="1797156588000"></span>
+                  <span class="git-time" data-timestamp="1797156724000"></span>
                   
                   <div class="git-commit-tooltip" role="tooltip">
                     <div class="git-tooltip-title">Recent commits</div>
@@ -1381,10 +1382,10 @@ Key.<span class="hljs-attr">F4</span>         <span class="hljs-comment"># &quot
                             
                           </div>
                           <div class="git-commit-details">
-                            <div class="git-commit-message" title="Update dependency docmd-search to v0.1.9 (#47)">Update dependency docmd-search to v0....</div>
+                            <div class="git-commit-message" title="Update dependency @docmd/core to v0.10.3 (#49)">Update dependency @docmd/core to v0.1...</div>
                             <div class="git-commit-meta">
                               <span class="git-commit-author">renovate[bot]</span>
-                              <span class="git-commit-date" data-timestamp="1797156588000"></span>
+                              <span class="git-commit-date" data-timestamp="1797156724000"></span>
                             </div>
                           </div>
                         </li>
@@ -1478,17 +1479,15 @@ Key.<span class="hljs-attr">F4</span>         <span class="hljs-comment"># &quot
       </div>
       
       
-      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.2","buildTime":"2026-12-13T10:10:17.260Z","buildDate":"2026-12-13","buildYear":"2026","gitCommit":"ad300fc","gitBranch":"main"},"DOCMD_VERSION":"0.10.2","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-13","GIT_COMMIT":"ad300fc","GIT_BRANCH":"main","git":{"commit":"ad300fc","branch":"main"},"site":{"title":"pyComputer","base":"/pyComputer/docs/"},"page":{"title":"Input Handling","slug":"/pyComputer/docs/sdk/input/","path":"sdk/input/index.html"},"frontmatter":{"title":"Input Handling","description":"SDK keyboard input reference","_git":{"lastUpdated":"2026-12-13T10:09:48.000Z","lastUpdatedTimestamp":1797156588000,"commits":[{"hash":"ad300fca884a6627890366d63ae9fd3ee0563f4f","shortHash":"ad300fc","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-13T10:09:48.000Z","timestamp":1797156588000,"message":"Update dependency docmd-search to v0.1.9 (#47)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
+      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.3","buildTime":"2026-12-13T10:12:32.369Z","buildDate":"2026-12-13","buildYear":"2026","gitCommit":"2e708f3","gitBranch":"main"},"DOCMD_VERSION":"0.10.3","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-13","GIT_COMMIT":"2e708f3","GIT_BRANCH":"main","git":{"commit":"2e708f3","branch":"main"},"site":{"title":"pyComputer","base":"/pyComputer/docs/"},"page":{"title":"Input Handling","slug":"/pyComputer/docs/sdk/input/","path":"sdk/input/index.html"},"frontmatter":{"title":"Input Handling","description":"SDK keyboard input reference","_git":{"lastUpdated":"2026-12-13T10:12:04.000Z","lastUpdatedTimestamp":1797156724000,"commits":[{"hash":"2e708f3e7a172828e1f5488e129bdcbeb9d1ded4","shortHash":"2e708f3","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-13T10:12:04.000Z","timestamp":1797156724000,"message":"Update dependency @docmd/core to v0.10.3 (#49)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
       
-      <script src="../../assets/js/docmd-runtime.js?v=mxloncoz"></script>
-      <script src="../../assets/js/docmd-main.js?v=mxloncoz"></script>
-      
-      <script src="../../assets/js/docmd-git.js?v=mxloncoz"></script>
-      <script src="../../assets/js/docmd-image-lightbox.js?v=mxloncoz" ></script>
-<script src="../../assets/js/vendor/minisearch.js?v=mxloncoz" ></script>
-<script src="../../assets/js/docmd-search.js?v=mxloncoz" ></script>
-<script src="../../assets/js/docmd-git.js?v=mxloncoz" ></script>
-<script src="../../assets/js/docmd-ai.js?v=mxloncoz" ></script>
+      <script src="../../assets/js/docmd-runtime.js?v=mxloq8yh" defer></script>
+      <script src="../../assets/js/docmd-main.js?v=mxloq8yh" defer></script>
+      <script src="../../assets/js/docmd-image-lightbox.js?v=mxloq8yh" defer></script>
+<script src="../../assets/js/vendor/minisearch.js?v=mxloq8yh" defer></script>
+<script src="../../assets/js/docmd-search.js?v=mxloq8yh" defer></script>
+<script src="../../assets/js/docmd-git.js?v=mxloq8yh" defer></script>
+<script src="../../assets/js/docmd-ai.js?v=mxloq8yh" defer></script>
 
   <!-- Search Modal (Injected by @docmd/plugin-search) -->
   <div id="docmd-search-modal" class="docmd-search-modal" style="display: none;" data-semantic="true" data-show-confidence="true" data-show-filters="true"

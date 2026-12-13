@@ -7,7 +7,7 @@ path: /sdk/input/
 updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-13T10:10:24.307Z"
+  generated_at: "2026-12-13T10:12:41.771Z"
 ---
 ---
 title: "Input Handling"

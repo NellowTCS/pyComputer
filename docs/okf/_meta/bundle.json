@@ -1,12 +1,12 @@
 {
-  "okf_version": "0.10.2",
+  "okf_version": "1.0.0",
   "bundle": {
     "name": "pycomputer",
     "title": "pyComputer",
     "description": "",
     "url": "https://nisoku.org/pyComputer/docs/",
     "generated_by": "@docmd/plugin-okf",
-    "generated_at": "2026-12-13T10:10:24.308Z",
+    "generated_at": "2026-12-13T10:12:41.771Z",
     "default_type": "concept"
   },
   "stats": {
