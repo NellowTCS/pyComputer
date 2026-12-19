@@ -4,10 +4,10 @@ title: pyComputer
 description: "A virtual computer in your terminal."
 source: "https://nisoku.org/pyComputer/docs/"
 path: /
-updated: 2026-12-15
+updated: 2026-12-19
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-15T23:31:46.527Z"
+  generated_at: "2026-12-19T12:48:25.330Z"
 ---
 ---
 title: "pyComputer"

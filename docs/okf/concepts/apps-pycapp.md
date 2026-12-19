@@ -4,10 +4,10 @@ title: ".pycapp Format"
 description: "The .pycapp distribution format"
 source: "https://nisoku.org/pyComputer/docs/apps/pycapp/"
 path: /apps/pycapp/
-updated: 2026-12-15
+updated: 2026-12-19
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-15T23:31:46.526Z"
+  generated_at: "2026-12-19T12:48:25.330Z"
 ---
 ---
 title: ".pycapp Format"
