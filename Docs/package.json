@@ -12,6 +12,6 @@
   "dependencies": {
     "@docmd/core": "^0.10.0",
     "@huggingface/transformers": "^4.3.0",
-    "docmd-search": "^0.1.0-alpha.1"
+    "docmd-search": "^0.2.0"
   }
 }
