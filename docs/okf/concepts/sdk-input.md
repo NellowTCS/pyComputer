@@ -4,10 +4,10 @@ title: "Input Handling"
 description: "SDK keyboard input reference"
 source: "https://nisoku.org/pyComputer/docs/sdk/input/"
 path: /sdk/input/
-updated: 2026-12-19
+updated: 2026-12-24
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T12:48:25.330Z"
+  generated_at: "2026-12-24T18:17:30.420Z"
 ---
 ---
 title: "Input Handling"
