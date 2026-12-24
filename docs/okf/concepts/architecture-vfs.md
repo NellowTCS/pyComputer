@@ -7,7 +7,7 @@ path: /architecture/vfs/
 updated: 2026-12-24
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T18:17:30.419Z"
+  generated_at: "2026-12-24T18:19:26.500Z"
 ---
 ---
 title: "VFS Layer"
