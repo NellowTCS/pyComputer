@@ -4,10 +4,10 @@ title: "Quick Start"
 description: "Get pyComputer running in under a minute"
 source: "https://nisoku.org/pyComputer/docs/getting-started/quickstart/"
 path: /getting-started/quickstart/
-updated: 2026-12-24
+updated: 2026-12-26
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T18:19:26.500Z"
+  generated_at: "2026-12-26T17:37:26.763Z"
 ---
 ---
 title: "Quick Start"

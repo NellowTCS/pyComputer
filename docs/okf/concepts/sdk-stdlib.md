@@ -4,10 +4,10 @@ title: "Standard Library"
 description: "SDK std module reference"
 source: "https://nisoku.org/pyComputer/docs/sdk/stdlib/"
 path: /sdk/stdlib/
-updated: 2026-12-24
+updated: 2026-12-26
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T18:19:26.500Z"
+  generated_at: "2026-12-26T17:37:26.763Z"
 ---
 ---
 title: "Standard Library"

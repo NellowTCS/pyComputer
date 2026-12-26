@@ -4,10 +4,10 @@ title: "Boot Sequence"
 description: "What happens when pyComputer starts"
 source: "https://nisoku.org/pyComputer/docs/architecture/boot/"
 path: /architecture/boot/
-updated: 2026-12-24
+updated: 2026-12-26
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T18:19:26.499Z"
+  generated_at: "2026-12-26T17:37:26.762Z"
 ---
 ---
 title: "Boot Sequence"
