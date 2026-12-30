@@ -4,10 +4,10 @@ title: "Core Concepts"
 description: "How pyComputer works"
 source: "https://nisoku.org/pyComputer/docs/getting-started/concepts/"
 path: /getting-started/concepts/
-updated: 2026-12-26
+updated: 2026-12-30
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-26T17:37:26.762Z"
+  generated_at: "2026-12-30T22:46:34.585Z"
 ---
 ---
 title: "Core Concepts"
