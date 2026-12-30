@@ -7,7 +7,7 @@ path: /apps/building/
 updated: 2026-12-30
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-30T22:46:34.584Z"
+  generated_at: "2026-12-30T22:48:55.417Z"
 ---
 ---
 title: "Building Apps"
