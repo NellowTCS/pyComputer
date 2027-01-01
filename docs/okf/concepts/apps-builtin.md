@@ -3,10 +3,10 @@ type: concept
 title: "Built-in Apps"
 source: "https://nisoku.org/pyComputer/docs/apps/builtin/"
 path: /apps/builtin/
-updated: 2026-12-30
+updated: 2027-01-01
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-30T22:48:55.417Z"
+  generated_at: "2027-01-01T14:45:15.888Z"
 ---
 # Built-in Apps
 

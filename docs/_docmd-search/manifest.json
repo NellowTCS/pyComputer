@@ -9,102 +9,102 @@
   "batchCount": 1,
   "files": {
     "apps/building.md": {
-      "mtime": 1798670908551.987,
+      "mtime": 1798814684633.5947,
       "size": 2678,
       "batches": []
     },
     "apps/builtin.md": {
-      "mtime": 1798670908552.0403,
+      "mtime": 1798814684633.6611,
       "size": 695,
       "batches": []
     },
     "apps/index.md": {
-      "mtime": 1798670908552.0403,
+      "mtime": 1798814684633.6611,
       "size": 932,
       "batches": []
     },
     "apps/pycapp.md": {
-      "mtime": 1798670908552.0403,
+      "mtime": 1798814684633.6611,
       "size": 1444,
       "batches": []
     },
     "architecture/boot.md": {
-      "mtime": 1798670908552.0403,
+      "mtime": 1798814684633.6611,
       "size": 1083,
       "batches": []
     },
     "architecture/index.md": {
-      "mtime": 1798670908552.1746,
+      "mtime": 1798814684633.852,
       "size": 1787,
       "batches": []
     },
     "architecture/kernel.md": {
-      "mtime": 1798670908552.1746,
+      "mtime": 1798814684633.852,
       "size": 1272,
       "batches": []
     },
     "architecture/vfs.md": {
-      "mtime": 1798670908552.1746,
+      "mtime": 1798814684633.852,
       "size": 1573,
       "batches": []
     },
     "getting-started/concepts.md": {
-      "mtime": 1798670908552.1746,
+      "mtime": 1798814684633.852,
       "size": 2926,
       "batches": []
     },
     "getting-started/installation.md": {
-      "mtime": 1798670908552.3335,
+      "mtime": 1798814684634.103,
       "size": 1123,
       "batches": []
     },
     "getting-started/quickstart.md": {
-      "mtime": 1798670908552.3335,
+      "mtime": 1798814684634.103,
       "size": 927,
       "batches": []
     },
     "index.md": {
-      "mtime": 1798670908552.3335,
+      "mtime": 1798814684634.103,
       "size": 2785,
       "batches": []
     },
     "sdk/index.md": {
-      "mtime": 1798670908552.3335,
+      "mtime": 1798814684634.103,
       "size": 2198,
       "batches": []
     },
     "sdk/input.md": {
-      "mtime": 1798670908552.4844,
+      "mtime": 1798814684634.2856,
       "size": 1373,
       "batches": []
     },
     "sdk/renderer.md": {
-      "mtime": 1798670908552.4844,
+      "mtime": 1798814684634.2856,
       "size": 2942,
       "batches": []
     },
     "sdk/stdlib.md": {
-      "mtime": 1798670908552.4844,
+      "mtime": 1798814684634.2856,
       "size": 2337,
       "batches": []
     },
     "sdk/vfs.md": {
-      "mtime": 1798670908552.4844,
+      "mtime": 1798814684634.2856,
       "size": 1452,
       "batches": []
     },
     "shell/commands.md": {
-      "mtime": 1798670908552.4844,
+      "mtime": 1798814684634.2856,
       "size": 1226,
       "batches": []
     },
     "shell/index.md": {
-      "mtime": 1798670908552.6504,
+      "mtime": 1798814684634.5005,
       "size": 1161,
       "batches": []
     },
     "shell/pkg.md": {
-      "mtime": 1798670908552.6504,
+      "mtime": 1798814684634.5005,
       "size": 1606,
       "batches": []
     }
